@@ -82,7 +82,7 @@
   <div class="card">
     <header>
       <h1>Privacy Policy</h1>
-      <p>TripDB &mdash; Last updated May 1, 2026</p>
+      <p>TripDB &mdash; Last updated May 16, 2026</p>
     </header>
 
     <p>TripDB is a personal travel organizer built for individual use. This policy explains what information the app collects, how it is used, and the choices you have.</p>
@@ -93,7 +93,7 @@
 
     <h2>Information we collect</h2>
 
-    <p><strong>Account &amp; contact information.</strong> When you sign in with Apple, we receive a Firebase user identifier and, if you choose to share it, your Apple-provided email address. You may also enter a name, phone number, and nationality in your profile.</p>
+    <p><strong>Account &amp; contact information.</strong> When you sign in with Apple, we receive a Firebase user identifier and, if you choose to share it, your Apple-provided email address. You may alternatively sign in via a magic link sent to your email address (passwordless email authentication, powered by Firebase Auth) — in this case your email address is stored as your account identifier. You may also enter a name, phone number, and nationality in your profile.</p>
 
     <p><strong>Trip and itinerary data.</strong> This includes trip names, destinations, dates, segment notes, day summaries, activity details, and booking information (airline, hotel, restaurant, car rental, confirmation codes, cost amounts, and currencies) that you enter into the app.</p>
 
@@ -116,6 +116,7 @@
       <li>Sync your trip data across your devices via Firebase Firestore.</li>
       <li>Allow you to share read or edit access to a trip with collaborators you invite by email.</li>
       <li>Extract structured booking details from confirmation photos you choose to scan (processed by Anthropic Claude, not stored).</li>
+      <li>Display weather forecasts for your trip destinations (processed by Open-Meteo using destination names you enter).</li>
     </ul>
 
     <h2>Data storage and security</h2>
@@ -127,9 +128,10 @@
     <h2>Third-party services</h2>
 
     <ul>
-      <li><strong>Google Firebase</strong> — authentication (Sign in with Apple relay), Firestore database, and Cloud Functions. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></li>
+      <li><strong>Google Firebase</strong> — authentication (Sign in with Apple relay and passwordless email), Firestore database, and Cloud Functions. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></li>
       <li><strong>Anthropic</strong> — processes booking confirmation photos on our behalf when you use the Scan feature. Images are sent for extraction only and are not retained. <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic Privacy Policy</a></li>
       <li><strong>Apple Sign in with Apple</strong> — authentication. Apple may provide a private relay email address rather than your actual email. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></li>
+      <li><strong>Open-Meteo</strong> — provides weather forecasts for your destinations. Destination city and airport names are sent to Open-Meteo's servers to retrieve forecasts. No account or personal information is transmitted. <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo Terms</a></li>
     </ul>
 
     <h2>Data retention and deletion</h2>
